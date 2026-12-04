@@ -1,0 +1,75 @@
+{
+ "nights": 4,
+ "first": "2026-11-05",
+ "last": "2026-11-25",
+ "FT1 forward-v1 filter": {
+  "kept": 2,
+  "skipped": 2,
+  "kept_mean_bp": -12.920968630246197,
+  "skipped_mean_bp": -14.81439961305822,
+  "difference_bp": 1.8934309828120224,
+  "t": 0.07529829311851106,
+  "verdict": "consistent"
+ },
+ "FT5 forward-v2 filter": {
+  "kept": 3,
+  "skipped": 1,
+  "kept_mean_bp": -21.47780820549436,
+  "skipped_mean_bp": 8.962688129874248,
+  "difference_bp": -30.440496335368607,
+  "t": NaN,
+  "verdict": "not supported"
+ },
+ "FT2 kept nights (v1)": {
+  "n": 2,
+  "mean_bp": -12.920968630246197,
+  "t": NaN,
+  "verdict": "not supported"
+ },
+ "FT3 stop 80 bp": {
+  "mean_bp": -13.867684121652207,
+  "paired_difference_bp": 0.0,
+  "keeps_the_gain": true,
+  "worst_bp": -38.59148735599069,
+  "worst_no_stop_bp": -38.59148735599069,
+  "cvar5_open_loss_bp": -38.59148735599069,
+  "cvar5_open_loss_no_stop_bp": -38.59148735599069,
+  "cuts_the_loss": false
+ },
+ "S2 stop 100 bp": {
+  "mean_bp": -13.867684121652207,
+  "paired_difference_bp": 0.0,
+  "keeps_the_gain": true,
+  "worst_bp": -38.59148735599069,
+  "worst_no_stop_bp": -38.59148735599069,
+  "cvar5_open_loss_bp": -38.59148735599069,
+  "cvar5_open_loss_no_stop_bp": -38.59148735599069,
+  "cuts_the_loss": false
+ },
+ "FW1 sizing by v1 p (exploratory)": {
+  "weighted_mean_bp": -13.89004142003345,
+  "unweighted_mean_bp": -13.867684121652207,
+  "paired_difference_bp": -0.022357298381241897,
+  "t": -0.017645219670020768
+ },
+ "FW2 5th-20th only (exploratory)": {
+  "early_n": 3,
+  "early_mean_bp": -21.47780820549436,
+  "late_n": 1,
+  "late_mean_bp": 8.962688129874248,
+  "t_difference": NaN
+ },
+ "FT4 the trade": {
+  "mean_bp": -13.867684121652207,
+  "t": -1.3489644196087305,
+  "winners": 0.25,
+  "verdict": "contradicted"
+ },
+ "mode": "forward",
+ "last_bar": "2026-11-30 23:59:00+00:00",
+ "errors": {},
+ "frozen": {
+  "v1": "forward-v1",
+  "v2": "forward-v2"
+ }
+}
