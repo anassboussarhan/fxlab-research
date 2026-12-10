@@ -1,0 +1,39 @@
+{
+ "dtcc_options": {
+  "ok": true,
+  "2026_12_09": 2322834,
+  "2026_12_08": "have",
+  "2026_12_07": "have",
+  "2026_12_06": "have",
+  "seconds": 0.0
+ },
+ "oanda_books": {
+  "ok": false,
+  "error": "RuntimeError('no OANDA_TOKEN secret (a free OANDA practice account token is needed)')",
+  "seconds": 0.0
+ },
+ "gld_daily": {
+  "ok": true,
+  "bytes": 697285,
+  "seconds": 0.1
+ },
+ "saxo_fx_options": {
+  "ok": true,
+  "bytes": 19283,
+  "seconds": 0.5
+ },
+ "gdelt_daily": {
+  "ok": true,
+  "JPY": 950,
+  "EUR": 35,
+  "USD": 968,
+  "GBP": 56,
+  "CHF": 928,
+  "AUD": 933,
+  "CAD": 929,
+  "NZD": "RuntimeError('https://api.gdeltproject.org/api/v2/doc/doc: H",
+  "GOLD": 928,
+  "SILVER": "RuntimeError('https://api.gdeltproject.org/api/v2/doc/doc: H",
+  "seconds": 461.5
+ }
+}
