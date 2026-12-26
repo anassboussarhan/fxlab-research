@@ -1,0 +1,28 @@
+{
+ "label": "fwd",
+ "from": "2026-11-16",
+ "to": "2099-12-31",
+ "days": 20,
+ "first_day": "2026-11-17 00:00:00",
+ "last_day": "2026-12-23 00:00:00",
+ "days_traded": 10,
+ "net_fut_bp": 8.357251304599432,
+ "t": 0.39474916502580565,
+ "t_vs_dev_mean": 0.23982484752281732,
+ "verdict": "inconclusive",
+ "gross_bp": 8.552823562488154,
+ "net_fut2_bp": 8.16167904671071,
+ "net_cfd_bp": 7.533787312348046,
+ "volsized_return_pct": 2.971115079650007,
+ "volsized_maxdd_pct": -0.9822328826309876,
+ "by_month_bp": {
+  "2026-11": 37.193636393668186,
+  "2026-12": -10.8670054214464
+ },
+ "dev": {
+  "mean_bp": 3.268,
+  "t": 2.2524,
+  "n": 1652
+ },
+ "power_note": "expected t at the development mean is about mean / (sd / sqrt(n))"
+}
